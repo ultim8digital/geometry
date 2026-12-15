@@ -1,8 +1,8 @@
-/* Official Apple iPhone 18 Pro Max artwork: full front, proportional and unobstructed. */
-body:not(.type-game) .hero-art{height:600px}
+/* Official Apple iPhone Duo artwork: full front, proportional and unobstructed. */
+body:not(.type-game) .hero-art{height:535px}
 body:not(.type-game) .hero-art .app-frame.apple-device{
-  width:min(270px,calc(100% - 10px));
-  aspect-ratio:49/100;
+  width:min(350px,calc(100% - 10px));
+  aspect-ratio:787/1097;
   top:18px;
   left:50%;
   transform:translateX(-50%);
@@ -17,6 +17,24 @@ body:not(.type-game) .hero-art .app-frame.apple-device{
 }
 .apple-device img{display:block;width:100%;height:auto}
 @media(max-width:360px){
-  body:not(.type-game) .hero-art{height:560px}
-  body:not(.type-game) .hero-art .app-frame.apple-device{width:250px;max-width:calc(100% - 10px)}
+  body:not(.type-game) .hero-art{height:460px}
+  body:not(.type-game) .hero-art .app-frame.apple-device{width:300px;max-width:calc(100% - 10px)}
 }
+
+/* An open Duo keeps both the title and the measurement visible in these languages. */
+body.type-book:is(.page-ta,.page-ml) .hero-art{
+  height:auto;
+  display:grid;
+  place-items:center;
+  padding-block:26px 4px;
+  row-gap:16px
+}
+body.type-book:is(.page-ta,.page-ml) .hero-art .app-frame.apple-device{
+  position:relative;
+  width:min(550px,calc(100% - 10px));
+  aspect-ratio:1031/749;
+  top:auto;
+  left:auto;
+  transform:none
+}
+body.type-book:is(.page-ta,.page-ml) .hero-art .art-caption{position:static}
