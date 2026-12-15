@@ -38,3 +38,17 @@ body.type-book:is(.page-ta,.page-ml) .hero-art .app-frame.apple-device{
   transform:none
 }
 body.type-book:is(.page-ta,.page-ml) .hero-art .art-caption{position:static}
+
+/* Fit the complete portrait thumbnail within the existing gallery height. */
+.screen-grid .screen-trigger > img {
+  width: auto;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+/* Keep the zoom control attached to the fitted thumbnail. */
+.screen-grid .screen-trigger {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
